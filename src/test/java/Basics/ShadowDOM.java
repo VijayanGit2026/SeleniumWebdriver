@@ -32,7 +32,7 @@ public class ShadowDOM {
 
 			// Level 1 shadow root -> UserName input
 			SearchContext shadow = host.getShadowRoot();
-			WebElement name = wait.until(d -> shadow.findElement(By.cssSelector("#kils")));
+			WebElement name = wait.until(_ -> shadow.findElement(By.cssSelector("#kils")));
 			name.sendKeys("ShadowDOM");
 			System.out.println("Typed in UserName: " + name.getDomProperty("value"));
 
